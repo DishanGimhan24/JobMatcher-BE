@@ -1,0 +1,12 @@
+Role Target: Software Engineer, Full-Stack Developer (Next.js / React / Node.js / NestJS), Backend Engineer, Cloud / DevOps Engineer, or AI / ML Backend Developer
+Location Preference: Remote (Worldwide / Work from Sri Lanka) OR On-site / Hybrid (Sri Lanka or Other Countries with Visa Sponsorship / Relocation Support)
+Experience: 3+ years (Software Engineer at The Web Sushi Pvt Ltd Jun 2025 – Present; Associate Web Developer at Aradhana Global Group Sep 2023 – Sep 2024)
+Skills: Java, Python, JavaScript, TypeScript, React, Next.js, TanStack Query, SWR, Node.js, NestJS, Express.js, FastAPI, RESTful APIs, WebSockets, JWT, OAuth, MySQL, PostgreSQL, MongoDB, Redis, AWS (EC2, Lambda, DynamoDB, SES, CloudFront, IAM, EventBridge, Cost Explorer), Nginx, Linux, Docker, Cloudflare, Git, Bitbucket CI/CD, GitHub Actions, XGBoost, scikit-learn, Pandas, LLM API integration (Gemini)
+Projects:
+1. POS, E-Commerce & Multi-Role Procurement Platforms (Next.js, React, Node.js, NestJS, WebSockets, Redis, AWS EC2/Lambda/SES/CloudFront, WebXPay)
+2. AI-Driven Wildlife Conflict Prediction Framework (Python, XGBoost, scikit-learn, Pandas, FastAPI, Docker)
+3. Multi-Account AWS Cost & Health Notification Tracker (AWS Lambda, DynamoDB, EventBridge, IAM, Next.js)
+4. AI-Powered CI/CD Log Analyzer & Auto-Fix Bot (Python, FastAPI, Docker, GitHub Actions, Gemini API)
+Constraints:
+- Suitable for Remote jobs worldwide (that allow working from Sri Lanka), On-site/Hybrid jobs in Sri Lanka, and On-site/Hybrid jobs in other countries that offer visa sponsorship or relocation support.
+- Mark as NOT_SUITABLE only if an on-site role outside Sri Lanka explicitly states "no visa sponsorship" or requires existing local citizenship/work permit, or if a role requires 5+ years of senior experience.
